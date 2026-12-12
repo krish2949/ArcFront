@@ -64,3 +64,8 @@ All routes except login and health require `Authorization: Bearer <token>`.
 | GET / PUT / DELETE | `/api/hosted-zones/{id}/records/{rid}` | Get, update, or delete record |
 | POST | `/api/hosted-zones/{id}/records/bulk-delete` | Bulk delete records (`{ids: []}`) |
 | GET | `/api/health` | Health check |
+
+
+## DEMO link (Vercel):
+
+https://arc-front-woad.vercel.app/
